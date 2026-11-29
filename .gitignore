@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno y secretos
+.env
+.env.local
+.env.*.local
+
+# Builds de producción
+frontend/dist/
+backend/dist/
+
+# Archivos de sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
