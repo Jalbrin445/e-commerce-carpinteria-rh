@@ -61,7 +61,8 @@ Aplicación web cliente-servidor desacoplada: interfaz pública y administrativa
 * **RF-06 Gestión de Productos e Imágenes (CRUD):** Usuarios con rol `admin` o `editor` pueden crear y editar productos, subir múltiples fotografías, definir la imagen principal y marcar/desmarcar la etiqueta "Nuevo". Solo `admin` puede eliminar registros.
 * **RF-07 Gestión de Categorías:** Administración de las líneas de producto del negocio.
 * **RF-08 Gestión de Usuarios y Roles:** Exclusivo para `admin`; permite crear cuentas (`admin`/`editor`), activar/desactivar accesos y restablecer contraseñas.
-* **RF-09 Configuración de Contacto:** Exclusivo para `admin`; permite actualizar el número oficial de WhatsApp de la empresa sin modificar código fuente.
+* **RF-09 Configuración de Contacto:** Exclusivo para `admin`; permite actualizar el número oficial de WhatsApp de la empresa sin modificar código fuente y también el enlace/embed del mapa desde `configuracion_sitio`.
+* **RF-10 Navegación Institucional y Secciones Corporativas:** El sistema debe proporcionar navegación directa desde la página principal hacia las vistas informativas de *Quiénes Somos* (`/nosotros`), *Servicios* (`/servicios`), *Proyectos Realizados* (`/proyectos`) y *Contacto y Ubicación* (`/contacto`), integrando llamados a la acción hacia WhatsApp en cada sección. Además, al momento de visitar `/contacto` se integra un mapa interactivo de geolocalización (Google Maps Embed) junto con la dirección física y horarios.
 
 ---
 
@@ -84,3 +85,4 @@ Aplicación web cliente-servidor desacoplada: interfaz pública y administrativa
 | RF-05, RNF-01 | HU-05 (Login privado seguro) | Admin / Editor | Alta |
 | RF-06, RF-07 | HU-06 (Gestión catálogo y fotos) | Admin / Editor | Alta |
 | RF-08 | HU-07 (Gestión de usuarios y roles) | Admin | Media |
+| RF-10 | HU-10 (Navegación institucional y corporativa) | Visitante | Media |

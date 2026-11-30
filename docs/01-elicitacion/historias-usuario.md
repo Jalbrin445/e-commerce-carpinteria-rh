@@ -125,3 +125,16 @@
 * **Criterios de Aceptación:**
   1. Solo el rol `admin` puede modificar el número de WhatsApp (incluyendo indicativo de país, ej. `57300...`).
   2. El cambio se refleja inmediatamente en todos los botones de cotización del catálogo público.
+
+---
+
+### HU-10: Navegación Institucional y Consulta Corporativa
+* **Como:** Visitante / Cliente
+* **Quiero:** Acceder desde el menú principal y los bloques destacados de inicio hacia las secciones *Quiénes Somos*, *Servicios*, *Proyectos Realizados* y *Contacto*
+* **Para:** Conocer la trayectoria de la empresa en carpintería RH y ferretería, revisar trabajos terminados, consultar servicios de corte/enchape y ubicar el punto físico.
+* **Prioridad:** Media | **Requisito asociado:** RF-10
+* **Criterios de Aceptación:**
+  1. La barra de navegación superior (`Navbar`) y el pie de página (`Footer`) permiten navegar sin recarga completa (SPA) entre Inicio, Catálogo, Proyectos, Servicios, Quiénes Somos y Contacto.
+  2. La sección *Proyectos Realizados* despliega una galería visual de trabajos ejecutados filtrable o gestionable desde el catálogo administrativo.
+  3. La sección *Servicios* detalla prestaciones complementarias (corte de tableros RH, enchape de cantos, asesoría) con botones directos a WhatsApp prellenados por servicio.
+  4. La vista *Contacto* muestra dirección física, horarios de atención, mapa de ubicación y acceso directo a WhatsApp.
