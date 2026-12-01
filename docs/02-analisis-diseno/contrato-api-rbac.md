@@ -155,3 +155,4 @@ En producción nunca se devuelve stack traces ni mensajes crudos de PostgreSQL a
     "mensaje":"Descripción segura y clara del error",
     "errores":[]
 }
+```
