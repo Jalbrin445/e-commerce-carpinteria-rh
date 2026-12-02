@@ -4,7 +4,7 @@ import helmet from 'helmet';
 import cookieParser from 'cookie-parser';
 import rateLimit from 'express-rate-limit';
 import dotenv from 'dotenv';
-
+import authRoutes from './routes/authRoutes.js';
 dotenv.config();
 
 const app = express();
@@ -54,6 +54,8 @@ app.use('/api', globalLimiter);
 app.use(express.json({ limit: '100kb' }));
 app.use(express.urlencoded({ extended: true, limit: '100kb' }));
 app.use(cookieParser());
+
+app.use('/api/v1/auth',authRoutes);
 
 // 6. Ruta de verificación de salud del servidor (Health Check)
 app.get('/api/v1/health', (req, res) => {
