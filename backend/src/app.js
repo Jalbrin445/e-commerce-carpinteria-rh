@@ -5,6 +5,8 @@ import cookieParser from 'cookie-parser';
 import rateLimit from 'express-rate-limit';
 import dotenv from 'dotenv';
 import authRoutes from './routes/authRoutes.js';
+import categoryRoutes from './routes/categoryRoutes.js';
+import configRoutes from './routes/configRoutes.js';
 dotenv.config();
 
 const app = express();
@@ -56,6 +58,9 @@ app.use(express.urlencoded({ extended: true, limit: '100kb' }));
 app.use(cookieParser());
 
 app.use('/api/v1/auth',authRoutes);
+app.use('/api/v1/categorias', categoryRoutes);
+app.use('/api/v1/configuracion',configRoutes);
+
 
 // 6. Ruta de verificación de salud del servidor (Health Check)
 app.get('/api/v1/health', (req, res) => {
